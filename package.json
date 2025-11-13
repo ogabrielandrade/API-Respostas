@@ -1,0 +1,19 @@
+{
+  "name": "cadastro-usuarios-api",
+  "version": "1.0.0",
+  "description": "API simples para cadastro de usuários com três endpoints de exemplo (status, validação, forçar erro).",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "body-parser": "^1.20.2"
+  },
+  "engines": {
+    "node": ">=14"
+  }
+}
